@@ -1,0 +1,1 @@
+Trajectory features improved held-out OOD AUROC in 4 of 6 model/scenario comparisons; this measures shift detection, not whether an individual prediction is correct.

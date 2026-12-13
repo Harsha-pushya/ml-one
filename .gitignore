@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+data/raw/
+data/processed/*
+!data/processed/
+!data/processed/train_medians.joblib
+!data/processed/scaler.joblib
+!data/processed/feature_engineering_stats.joblib
+!data/processed/model_medians.joblib
+.env
+.DS_Store

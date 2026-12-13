@@ -1,0 +1,9 @@
+{
+  "scope": "user-provided subset",
+  "manifest_records": 22977,
+  "manifest_patients": 4787,
+  "retained_records": 22977,
+  "retained_patients": 4787,
+  "all_missing_rows_dropped": 0,
+  "label_rule": "normal substring"
+}
